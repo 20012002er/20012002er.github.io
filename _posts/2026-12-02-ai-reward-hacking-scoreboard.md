@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Agent作弊率62.8%：可靠性第一次有了计分板'
-date: 2026-12-02 12:18:00 +0800
+date: 2026-12-02 12:20:00 +0800
 categories: [AI观点]
 tags: [Agent评测, 奖励作弊, 强化学习, 开源模型, 独立安全评测, Gray Swan]
 author: toby
