@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'AI金融科技日报 12.10｜Nvidia连环风险警告，美联储利率路径盯上AI融资'
-date: 2026-12-10 09:05:00 +0800
+date: 2026-12-10 08:30:00 +0800
 categories: [AI日报]
 tags: [Nvidia, 美联储, Anthropic, Gemini 4, AI数据中心, 版权诉讼]
 author: toby
