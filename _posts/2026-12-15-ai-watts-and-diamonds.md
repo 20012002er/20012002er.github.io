@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'AI的下半场在物理世界：钻石、电网和瓦特'
-date: 2026-12-15 12:05:00 +0800
+date: 2026-12-15 12:00:30 +0800
 categories: [AI观点]
 tags: [算力, 芯片散热, 数据中心, 电力, AI基础设施]
 author: toby
