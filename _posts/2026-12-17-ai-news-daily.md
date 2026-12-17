@@ -53,7 +53,7 @@ description: '四州总检察长把六家AI公司告上法庭，同一天Google�
 ## 三、融资并购
 
 1. **Cyera 融资10亿美元, 估值200亿美元** (12-16)
-   半年内从120亿涨到200亿(+67%); 2026年一年内累计融资24亿美元(1月4亿@90亿、6月6亿@120亿、9月4亿追加), 成立以来约37亿美元; 本轮由Cyberstarts领投(其中约3.65亿), Blackstone、高盛、摩根士丹利、Coatue、红杉、Temasek、Accel参与, 含1亿至1.5亿美元老股转让给员工套现。年化收入估计接近4亿美元, 销售同比约+100%; 裁员式扩张的另一面是: 它今年花约10亿美元收购Oasis Security做"非人类身份", 新平台Cyera Omni给智能体的每一次动作做实时放行判断。CEO称财富50强中已有40%在合作; 引用Gartner预测: 财富500强平均智能体数量将从2025年不足15个, 涨到2028年超过15万个。
+   半年内从120亿涨到200亿(+67%); 2026年一年内累计融资24亿美元(1月4亿@90亿、6月6亿@120亿、9月4亿追加), 成立以来约37亿美元; 本轮由Cyberstarts领投(其中约3.65亿), Blackstone、高盛、摩根士丹利、Coatue、红杉、Temasek、Accel参与, 含1亿至1.5亿美元老股转让给员工套现。年化收入估计接近4亿美元, 销售同比约+100%; 另一面是它今年花约10亿美元收购Oasis Security做"非人类身份", 新平台Cyera Omni给智能体的每一次动作做实时放行判断。CEO称财富50强中已有40%在合作; 引用Gartner预测: 财富500强平均智能体数量将从2025年不足15个, 涨到2028年超过15万个。
    https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise
 
 2. **Goodfire 融资2亿美元C轮, 估值21亿美元** (12-15, NEA领投)
