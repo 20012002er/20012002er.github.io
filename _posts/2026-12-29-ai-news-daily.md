@@ -108,7 +108,7 @@ description: '国家计算机病毒应急处理中心通报境内出现针对 AI
    https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
 
 7. **《我把才华埋葬在昨天》：一位 DeepSeek 内核工程师的年终自述** (12-28, HN 热议)
-   DeepSeek 内核研究方向研究员刘胜与写下年终反思，由 Fred Gao 翻译成英文后 12 月 28 日在 HN 引发讨论。他北京大学魏名超算队前队长、2025 年 4 月加入 DeepSeek，负责交付 DeepSeek V4.1 的主要 attention kernel；上半年他刚把华为平台 attention kernel 的张量单元利用率推到 98% 以上，下半年 AI 就开始接手内核开发的外围工作、再逐渐进入内核设计与实现本身。他写道："我的刀可能还像以前一样快，但这个时代已经没人用刀了。"他还评述流行起来的"大睡理论"（AI 进步太快，不如睡一觉等更强的模型出来）：如果今天没人做这些工作，那些"以后的模型"就不会出现；"凡是还留着人的地方，就是进化速度的瓶颈"。
+   DeepSeek 内核研究方向研究员刘胜与写下年终反思，由 Fred Gao 翻译成英文后 12 月 28 日在 HN 引发讨论。他北京大学未名超算队前队长、2025 年 4 月加入 DeepSeek，负责交付 DeepSeek V4.1 的主要 attention kernel；上半年他刚把华为平台 attention kernel 的张量单元利用率推到 98% 以上，下半年 AI 就开始接手内核开发的外围工作、再逐渐进入内核设计与实现本身。他写道："我的刀可能还像以前一样快，但这个时代已经没人用刀了。"他还评述流行起来的"大睡理论"（AI 进步太快，不如睡一觉等更强的模型出来）：如果今天没人做这些工作，那些"以后的模型"就不会出现；"凡是还留着人的地方，就是进化速度的瓶颈"。
    https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 
 ## 六、市场数据
